@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Lien vers le fichier CSS externe -->
+  <link rel="stylesheet" href="inscrip - Copie_bis.css">
+  <title>Formulaire d'Inscription</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Inscription</h2>
+    <!-- Formulaire d'inscription -->
+    <form action="../../../../routeur/traitementinscriptionvisiteurs.php" method="post">
+      <!-- Champ pour le nom -->
+      <label for="nom">Nom:</label>
+      <input type="text" id="nom" name="nom" required><br>
+
+      <!-- Champ pour le prénom -->
+      <label for="prenom">Prénom:</label>
+      <input type="text" id="prenom" name="prenom" required><br>
+
+      <!-- Champ pour l'email -->
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br>
+
+      <!-- Champ pour le mot de passe -->
+      <label for="motDePasse">Mot de Passe:</label>
+      <input type="password" id="motDePasse" name="mot_de_passe" required><br>
+
+      <!-- Champ pour confirmer le mot de passe -->
+      <label for="confirmMotDePasse">Confirmer le Mot de Passe:</label>
+      <input type="password" id="confirmMotDePasse" name="confirmMotDePasse" required><br>
+
+      <!--bouton a cocher pour la condition d'utilisation-->
+      J'ai accepte les conditions d'utilisation <br>
+      <input type="checkbox" name="condition" id="condition">
+      
+    <!-- Bouton pour soumettre le formulaire -->
+      <button type="submit" class="butt">S'inscrire</button>
+    </form>
+  </div>
+  <footer>
+    <p>
+        <a href="#politique de confidentialité">Politique de confidentialité</a><br>
+        <a href="#condition d utilistaion">Condition d'utilisation</a><br>
+        <a href="#mention legal">mention legal</a><br>
+        <a href="#cookies">Cookies</a>
+        
+    </p>
+    <p class="contact">
+        <a href="mailto:alifa.acherif1@ugb.edu.sn">Contactez-nous</a>
+        <a href="#FAQ">FAQ</a>
+        <a href="#Urgence">Urgence</a><br>
+        <a href="#facebook"><img src="facebook.png" alt="" srcset="" width="40px" height="40px"></a>
+        <a href="#linkidin"><img src="linkedin.png" alt="" srcset="" width="40px" height="40px"></a>
+        <a href="#whatsapp"><img src="whatsapp.png" alt="" srcset="" width="40px" height="40px"></a><br>
+        &copy; 2023 Docta-Teranga. Tous droits réservés.
+   </p>
+   <p class="droite">
+        <img src="logo.png" alt="logo" srcset="" width="90px" height="90px">
+   </p>
+  </footer>
+  <script src="inscrip.js" defer></script>
+</body>
+</html>

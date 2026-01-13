@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+  <html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Disponibilite</title>
+        <link href="Gestion_de_disponibilite.css" rel="stylesheet">
+    </head>
+    <body>
+        <h1><marquee>Gestion de disponibilite</marquee></h1>
+        <img src="newimage/photo_profil.jpg" alt="profil">
+        <div class="profil">
+            <h2>Dr. cheikh Fall</h2>
+            <h4>Cabinet: Fann</h4>
+            <h4>Service offerte: Dentisterie</h4>
+        </div>
+        <h2>Vos plages horaires</h2>
+        <form>
+          <div id="ens">
+            <div class="fisrt">
+              <fieldset class="fields1">
+                <legend>horaires</legend>
+                <input type="date" id="date1" name="date" required><br/>
+                <label for="heure">heure de consultation</label><br/>
+                <input type="time" id="heure" name="heure" required>&nbsp;a&nbsp;<input type="time" id="heure2" name="heure2" required>
+              </fieldset> 
+            </div>
+          </div>
+          <input type="submit" id="valide" value="valider">
+        </form>
+        <script src="Gestion_de_disponibilite.js" defer></script>
+    </body>
+  </html>

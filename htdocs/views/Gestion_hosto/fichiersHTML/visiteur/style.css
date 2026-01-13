@@ -1,0 +1,131 @@
+
+  /* Styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Styles pour le conteneur principal */
+  .tout {
+    display: flex;
+    flex-direction: column;
+  
+  }
+  
+  /* Styles pour l'entête */
+  .tout header .entete {
+    background-image: url('bacol.png');
+    background-size: cover; 
+    background-position: center;
+    width: 100%;
+    padding-left: 10px;
+    height: 300px;
+    text-align: left;
+  }
+  
+  /* Styles pour le contenu de l'entête */
+  .entete h3 {
+    color: rgb(19, 64, 101);
+    font-size: 38px;
+    padding: 20px;
+  }
+  
+  /* Styles pour l'image dans l'entête */
+  .tout header .entete img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Styles pour le titre du contenu principal */
+  .corp h3 {
+    padding-top: 20px;
+    font-size: 100px;
+  }
+  
+  /* Styles pour l'article */
+  article {
+    background-color: #eeebe8f3;
+    padding: 20px;
+    text-align: center;
+  }
+  .form h3{
+    font-size: 38px;
+  }
+  /* Styles pour la liste des services */
+  article .image ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 0;
+  }
+  
+  /* Styles pour les éléments de la liste des services */
+  article .image ul li {
+    flex: 1 1 200px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Styles pour les images dans les éléments de la liste des services */
+  article .image ul li img {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; 
+  }
+  
+  /* Styles pour les paragraphes dans les éléments de la liste des services */
+  .nonn p {
+    font-size: 25px;
+  }
+  
+  /* Styles pour la barre de recherche */
+  #search-form {
+    margin-bottom: 20px;
+  }
+  
+  /* Styles pour l'entrée de recherche */
+  #search-input {
+    width: 100%;
+    height: 36px;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 22px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Styles pour le bouton de recherche */
+  button {
+    width: 100%;
+    height: 34px;
+    max-width: 100px;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Styles pour le survol du bouton de recherche */
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Media queries pour une mise en page responsive */
+  @media screen and (max-width: 768px) {
+    /* Ajustements pour l'entête */
+    .tout header .entete img {
+      max-width: 250px;
+    }
+    
+    /* Ajustements pour les éléments de la liste des services */
+    article .image ul li {
+      flex: 1 1 45%; /* Permettre à deux éléments de tenir par ligne */
+    }
+  }
+  

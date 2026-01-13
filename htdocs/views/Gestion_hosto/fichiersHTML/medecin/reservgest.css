@@ -1,0 +1,190 @@
+/*
+td,th{
+    border: 1px solid black;
+}
+table{
+    border-collapse: collapse;
+}
+
+h1{
+    margin-bottom: 10px;
+}
+caption{
+    font-size: 40px;
+}
+body{
+ background-color: rgb(88, 88, 196);
+ max-width: 100%;
+ min-width: 100%;
+}
+th{
+    font-size: 1.6em;
+    padding: 30px;
+    color: white;
+    background-color: rgb(36, 36, 160);
+}
+td{
+    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.2em;
+    padding: 16px;
+}
+button{
+    padding: 8px;
+    border: 1px rgb(111, 111, 230);
+    font-weight: bold;
+}
+div{
+    border: 1px solid black;
+    margin-top: 10px;
+    background-color: white;
+}
+.vert{
+    background-color: rgb(127, 221, 127);
+}
+.rouge{
+    background-color: rgb(245, 103, 103);
+}
+button:active{
+    background-color: white;
+}
+a{
+    color: white;
+    font-weight: bold;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+td,th{
+    border: 1px solid black;
+}
+table{
+    border-collapse: collapse;
+}
+
+h1{
+    margin-bottom: 10px;
+}
+caption{
+    font-size: 40px;
+    color: white;
+}
+body{
+ background-color: rgb(88, 88, 196);
+}
+th{
+    font-size: 1.6em;
+    padding: 30px;
+    color: white;
+    background-color: rgb(36, 36, 160);
+}
+td{
+    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.2em;
+    padding: 16px;
+}
+button{
+    padding: 5px;
+    border: 1px rgb(111, 111, 230);
+    font-weight: bold;
+    margin-top: 2px;
+}
+table{
+    border: 1px solid black;
+    margin-top: 10px;
+    background-color: white;
+    margin-right: 60px;
+}
+.vert{
+    background-color: rgb(127, 221, 127);
+}
+.rouge{
+    background-color: rgb(245, 103, 103);
+}
+button:active{
+    background-color: white;
+}
+a{
+    color: white;
+    font-weight: bold;
+}
+td{
+    background-color: white;
+}
+
+
+
+
+/* Ajout de styles pour les écrans de petite taille */
+@media screen and (max-width: 767px) {
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+    }
+    caption {
+        font-size: 24px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Ajout de styles pour les écrans de taille moyenne */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    table {
+        font-size: 16px;
+    }
+    th, td {
+        padding: 10px;
+    }
+    caption {
+        font-size: 32px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+}
+
+/* Styles pour les grands écrans (au-delà de 1023px de largeur) */
+@media screen and (min-width: 1024px) {
+    table {
+        font-size: 18px;
+    }
+    th, td {
+        padding: 12px;
+    }
+    caption {
+        font-size: 40px;
+    }
+    h1 {
+        font-size: 40px;
+    }
+}
+
+
+
+
+
+

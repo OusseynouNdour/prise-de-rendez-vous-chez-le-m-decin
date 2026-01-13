@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>connexion</title>
+    <link rel="stylesheet" href="connexion.css">
+</head>
+<body>
+    <form action="../../../../routeur/traitementconnectionvisiteurs.php" method="post">
+        <label for="mail">E-mail</label>
+        <input type="email" name="email" id="mail" pattern="^[a-zA-Z0-9._-]+@[a-z0-9.-]+\.[a-z]{2,}$" required><br>
+        <label for="motDePasse">mot de passe</label>
+        <input type="password" name="mot_de_passe" id="motDePasse" required><br>
+        
+        
+        <input type="submit" name="se connecter" value="Se connecter"><br/>
+        <p>j'ai pas un compte <a href="inscription.html">je m'inscris</a></p>
+    </form>
+</body>
+</html>

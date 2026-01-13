@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gestion des Pages d'Aide</title>
+    <script src="../fichiersJS/main.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6e6e6;
+            color: #333;
+            margin: 0;
+        }
+        header {
+            background-color: #4a6fa4;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        nav li {
+            display: inline;
+            margin: 0 10px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        h2 {
+            background-color: #8aa4ca;
+            color: #ffffff;
+            padding: 10px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #4a6fa4;
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #4a6fa4;
+            color: #ffffff;
+        }
+        tr:nth-child(even) {
+            background-color: #adbfda;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+        form input[type="submit"] {
+            background-color: #8aa4ca;
+            color: #ffffff;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form input[type="submit"]:hover {
+            background-color: #4a6fa4;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav li {
+                display: block;
+                margin: 10px 0;
+            }
+
+            form input, form textarea {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gestion des Pages d'Aide</h1>
+        <nav>
+            <ul>
+                <li><a href="./manage-users.html">Utilisateurs</a></li>
+                <li><a href="./manage-reservations.html">Réservations</a></li>
+                <!-- Ajoutez d'autres liens de navigation ici -->
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Liste des Pages d'Aide</h2>
+        <table>
+            <!-- Affichez la liste des pages d'aide ici -->
+        </table>
+        
+        <h2>Ajouter une Nouvelle Page d'Aide</h2>
+        <form action="#" method="post">
+            <label for="title">Titre :</label>
+            <input type="text" name="title" required>
+            <br>
+            <label for="content">Contenu :</label>
+            <textarea name="content" rows="5" required></textarea>
+            <br>
+            <input type="submit" value="Ajouter">
+        </form>
+    </main>
+    
+    <footer>
+        <!-- Pied de page ici -->
+    </footer>
+</body>
+</html>

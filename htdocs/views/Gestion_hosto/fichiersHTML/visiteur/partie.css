@@ -1,0 +1,142 @@
+/* Réinitialisation de certains styles par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* En-tête */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1e8ef0;
+    color: #fff;
+}
+
+header img {
+    margin-left: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Barre de recherche */
+#barre_recherche {
+    margin-right: 20px;
+}
+
+#Barre {
+    padding: 5px;
+}
+
+/* Contenu principal */
+main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+main aside {
+    flex-basis: 20%;
+    margin: 10px;
+    padding: 20px;
+    background-color: #fff;
+    height: 300px;
+    width: 00px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+main .partmain {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+main .partmain span {
+    flex-basis: 30%;
+    text-align: center;
+    margin: 10px;
+}
+
+/* Conteneur de texte */
+.conteneur .txt {
+    background-color: #fff;
+    margin: 20px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Partenaires */
+.partenaire {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.partenaire img {
+    margin: 10px;
+}
+
+/* Pied de page */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p, footer a {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer .contact a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+footer .droite img {
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    header, main, .partenaire, footer .contact {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin-bottom: 10px;
+    }
+}

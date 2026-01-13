@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+  <html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Medecin</title>
+        <link href="inscription_medecin.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <p id="tete"><marquee>Bienvenue sur le site reserve aux medecins</marquee></p>
+            <h1>Inscription et Profil</h1>
+        </header>
+        <main>
+            <div id="div0">
+                <p id="phrase">veuiller creer un profil</p>
+                <form action="../../../../routeur/traitementinscriptionmedecin.php" method="post">
+                    <div class="prenometnom">
+                        <label for="prenom">Votre prenom: </label><br/>
+                        <input type="text" id="prenom" name="prenom" pattern="^[A-Z][a-zA-Z]+$" placeholder="Ex:Amadou" required><br/>
+                        <label for="nom">Votre nom: </label><br/>
+                        <input type="text" id="nom" name="nom" pattern="^[A-Z][a-zA-Z]+$" placeholder="Ex:Sall" required><br/>
+                    </div>
+                    <fieldset class="genre">
+                        <legend>genre</legend>
+                        <input type="radio" id="sexeh" name="genre" value="Homme" required>
+                        <label for="sexeh" class="hom">Homme</label>
+                        <input type="radio" id="sexef" name="genre" value="Femme">
+                        <label for="sexef" class="fem">Femme</label><br/>
+                    </fieldset>
+                    <label for="structure">votre cabinet : </label><br/>
+                    <input type="text" id="structure" name="cabinet" placeholder="nom du cabinet" required>
+                    <fieldset class="identifiants">
+                        <legend>Identifiants</legend>
+                        <label for="mail">votre email administratif: </label><br/>
+                        <input type="email" id="mail" name="email" placeholder="Ex:abcd13@gmail.com" pattern="^[a-z0-9._-]+@[a-z0-9._-]+\.[a-z0-9._-]+$" required><br/>
+                        <label for="passwd">Votre mot de passe: </label><br/>
+                        <input type="password" id="passwd" name="mot_de_passe" pattern=".{8,}" title="au moins 8 caracteres pour le mot de passe" required><br/>
+                        <label for="confirmation">Confirmez le mot de passe: </label><br/>
+                        <input type="password" id="confirmation" name="confirm" required><br/>
+                    </fieldset>
+                    <fieldset class="offres">
+                        <legend>votre specialite</legend>
+                        <label for="services"></label>
+                        <select class="selection" name="specialie" id="services" size="4" required>
+                            <option value="reanimation chirugicale">Reanimation Chirugicale</option>
+                            <option value="cardiologie">Cardiologie</option>
+                            <option value="chirurgie">Chirurgie</option>
+                            <option value="dentisterie">Dentisterie</option>
+                            <option value="dermatologie">Dermatologie</option>
+                            <option value="gynecologie">Gynecologie</option>
+                            <option value="information medicale">Information Medicale</option>
+                            <option value="neurochirurgie">Neurochirurgie</option>
+                            <option value="neurologie">Neurologie</option>
+                            <option value="neuropsychiatrie">Neuropsychiatrie</option>
+                            <option value="pédiatrie">Pédiatrie</option>
+                            <option value="psychiatrie">Psychiatrie</option>
+                            <option value="radiothérapie">Radiothérapie</option>
+                            <option value="rhumatologie">Rhumatologie</option>
+                            <option value="radiologie">Radiologie</option>
+                            <option value="ophtalmologie">Ophtalmologie</option>
+                        </select>
+                    </fieldset>
+                    <input type="submit" id="valide" name="envoyer" value="connexion">
+                    <input type="reset"  id="invalide" name="effacer" value="effacer"><br/>
+                </form>
+        </main>
+        <script src="incription_medecin.js" defer></script>
+    </body>
+  </html>

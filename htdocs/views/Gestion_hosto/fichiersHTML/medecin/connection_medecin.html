@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+  <html>
+    <head lang="fr">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>connexion_medecin</title>
+        <link href="connection_medecin.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="principal">
+            <h1><marquee>connectez-vous avec vos identifiants</marquee></h1>
+            <div class="connecter">
+                <form method="post" action="../../../../routeur/traitementconnectionmedecins.php">
+                    <label for="mail">votre email administratif: </label><br/>
+                     <input type="email" id="mail" name="email" placeholder="emails:" required><br/>
+                     <label for="passwd" >Votre mot de passe: </label><br/>
+                    <input type="password" id="passwd" name="mot_de_passe" placeholder="mot de passe:" required><br/>
+                    <a href="" title="cliquez ici">mot de passe oublie?</a>
+                    <a href="inscription_medecin.html">creer un nouveau compte</a><br/>
+                    <input type="submit" id="valide" name="envoyer" value="valider" style="width: 100px;">
+                    <input type="reset" name="effacer" value="effacer" style="width: 100px;"><br/>
+                    <!--<a id="case" href="Gestion_de_disponibilite.html">Connexion</a>-->
+                </form>
+            </div>
+        </div>
+        <!--<script src="connexion_medecin.js" defer></script>-->
+    </body>
+  </html>

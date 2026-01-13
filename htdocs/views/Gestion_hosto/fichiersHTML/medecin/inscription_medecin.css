@@ -1,0 +1,258 @@
+/*#tete{
+    color: white;
+    font-size: 2em;
+}
+
+.genre{
+    padding: 8px;
+}
+select option{
+    font-weight: bold;
+}
+main{
+    margin-left: 400px;
+    margin-right: 600px;
+}
+label,legend{
+    font-weight: bold;
+}
+header h1{
+    margin-top: 0%;
+    margin-left: 400px;
+    color: white;
+}
+
+main >div{
+    border: 5px blue solid;
+    padding: 20px;
+    border-radius: 9px 9px 9px 9px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.8);
+    margin-bottom: 10px;
+    background-color: white;
+}
+.prenometnom input{
+    padding: 8px;
+}
+#structure{
+    padding: 10px;
+}
+body{
+    background-color: rgba(61, 61, 235, 0.808);
+    width: 100%;
+    height: 400px;
+    background-size: 100% 100%;
+    height: auto;
+}
+.offres{
+    margin-bottom: 15px;
+}
+#valide,#invalide{
+    background-color: rgba(61, 61, 235, 0.808);
+    font-weight: bold;
+    color: white;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#tete{
+    font-size: 1.3em;
+}
+/*paragraphe du header*/
+
+main {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.3em;
+    background-color: rgba(61, 61, 235, 0.808);
+}
+
+#div0 {
+    padding: 10px;
+    border-radius: 9px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+    margin-bottom: 10px;
+    background-color: white;
+}
+/*pour le div contenant le formulaire*/
+
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+
+#valide, #invalide {
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(61, 61, 235, 0.808);
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/*pour les input submit et reset*/
+
+
+footer {
+    background-color: white;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        padding: 10px;
+    }
+
+    #div0 {
+        margin: 0 10px;
+    }
+
+    form {
+        max-width: none;
+    }
+}
+
+.genre{
+    padding: 0px;
+    padding-left: 3px;
+}
+.hom,.fem{
+    font-size: 20px;
+    position: absolute;
+    margin-top: -27px;
+    margin-left: 100px;
+}
+/*les labels de Homme et Femme du type radio*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*#tete{
+    color: white;
+    font-size: 2em;
+}
+
+.genre{
+    padding: 8px;
+}
+select option{
+    font-weight: bold;
+}
+main{
+    margin-left: 400px;
+    margin-right: 600px;
+}
+label,legend{
+    font-weight: bold;
+}
+header h1{
+    margin-top: 0%;
+    margin-left: 400px;
+    color: white;
+}
+
+main >div{
+    /*border: 5px blue solid;*
+    padding: 20px;
+    border-radius: 9px 9px 9px 9px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.8);
+    margin-bottom: 10px;
+    background-color: white;
+}
+.prenometnom input{
+    padding: 8px;
+}
+#structure{
+    padding: 10px;
+}
+body{
+    background-color: rgba(61, 61, 235, 0.808);
+    width: 100%;
+    height: 400px;
+    background-size: 100% 100%;
+    height: auto;
+}
+.offres{
+    margin-bottom: 15px;
+}
+#valide,#invalide{
+    background-color: rgba(61, 61, 235, 0.808);
+    font-weight: bold;
+    color: white;
+}*/

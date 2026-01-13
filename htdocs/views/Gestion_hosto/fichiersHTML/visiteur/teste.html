@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avis et Évaluations</title>
+    <link rel="stylesheet" href="style55.css">
+</head>
+<body>
+  <section>
+
+  </section>
+<header>
+    <h1>Avis et Évaluations</h1>
+</header>
+
+<main>
+    <form id="reviewForm">
+        <label for="username">Nom d'utilisateur:</label>
+        <input type="text" id="username" required>
+
+        <label for="rating">Évaluation (1-5):</label>
+        <input type="number" id="rating" min="1" max="5" required>
+
+        <label for="comment">Commentaire:</label>
+        <textarea id="comment" rows="4" required></textarea>
+
+        <button type="button" onclick="addReview()">Ajouter un avis</button>
+    </form>
+
+    <ul class="reviews" id="reviewsList"></ul>
+</main>
+<script src="avis.js" defer></script>
+</body>
+</html>

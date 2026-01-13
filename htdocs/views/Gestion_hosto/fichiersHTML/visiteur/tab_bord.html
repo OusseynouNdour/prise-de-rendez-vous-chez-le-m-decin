@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pat1style.css">
+    <title>Tableau de Bord des Réservations</title>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="logo du site" title="logo" width="90px" height="90px">
+        <nav>
+             <ul>
+                 <li><a href="acceuil.html">Acceuil</a></li>
+                 <li><a href="calendrier.html">Service</a></li>
+                 <li><a href="avis.html">Votre Avis</a></li>
+               <li><a href="../../index.html"><img src="contact.png" alt=""  width="35px" height="35px"></a></li>
+           </ul>
+       </nav>
+    </header>
+    <!--formulaire de reservasion-->
+    <nav>
+        <div class="reservation-form">
+            <h2>Veuillex faire votre reservation</h2>
+            <marquee behavior="scroll" direction="left"  scrollamount="3">
+                vous serez contacter au plus vide possible
+            </marquee>
+            <label for="date">Date:</label>
+            <input type="date" id="date">
+    
+            <label for="time">Heure:</label>
+            <input type="time" id="time">
+    
+            <button class="btn" onclick="ajouterReservation()">Réserver</button>
+            <button><a href="pais.html">Payer</a></button>
+        </div>
+    </nav>
+    <div class="dashboard">
+        <h1>Tableau de Bord des Réservations</h1>
+        <div id="reservations">
+            <!-- Les réservations seront affichées ici -->
+        </div>
+    </div>
+    <footer>
+        <p>
+            <a href="#politique de confidentialité">Politique de confidentialité</a><br>
+            <a href="#condition d utilistaion">Condition d'utilisation</a><br>
+            <a href="#mention legal">mention legal</a><br>
+            <a href="#cookies">Cookies</a>
+            
+        </p>
+        <p class="contact">
+            <a href="mailto:alifa.acherif1@ugb.edu.sn">Contactez-nous</a>
+            <a href="#FAQ">FAQ</a>
+            <a href="#Urgence">Urgence</a><br>
+            <a href="#facebook"><img src="facebook.png" alt="" srcset="" width="40px" height="40px"></a>
+            <a href="#linkidin"><img src="linkedin.png" alt="" srcset="" width="40px" height="40px"></a>
+            <a href="#whatsapp"><img src="whatsapp.png" alt="" srcset="" width="40px" height="40px"></a><br>
+            &copy; 2023 Docta-Teranga. Tous droits réservés.
+       </p>
+       <p class="droite">
+            <img src="logo.png" alt="logo" srcset="" width="90px" height="90px">
+       </p>
+    </footer>
+    <script src="partiquefunction.js" defer></script>
+</body>
+</html>

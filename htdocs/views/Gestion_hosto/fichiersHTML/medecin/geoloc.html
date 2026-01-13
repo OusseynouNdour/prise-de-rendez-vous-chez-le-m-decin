@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Géolocalisation</title>
+    <link rel="stylesheet" href="geoloc.css">
+    
+</head>
+<body>
+    <h1>Ma Géolocalisation</h1>
+    <div id="map"></div>
+    <script src="geoloc.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=VOTRE_CLE_API&callback=initMap" async defer></script>
+</body>
+</html>
+
+<!--Bien sûr, je vais expliquer en détail ce que signifie remplacer 'VOTRE_CLE_API'par la clé d'API Google Maps que vous avez obtenue pour votre projet.
+
+Lorsque vous utilisez l'API Google Maps JavaScript, Google exige une clé d'API pour identifier et authentifier votre application. Cette clé est unique à votre projet et permet à Google de suivre l'utilisation de l'API, d'appliquer des restrictions et, dans certains cas, de fabriquer en fonction de l'utilisation.
+
+Voici comment obtenir une clé d'API Google Maps et où vous devez la remplacer dans le code :
+
+Obtenez une clé d'API Google Maps :
+
+Allez sur le site Google Cloud Console ( https://console.cloud.google.com/ ).
+Créez un projet ou utilisez un projet existant.
+Dans le tableau de bord de votre projet, cliquez sur "Activer les API et les services".
+Recherchez "Maps JavaScript API" et cliquez pour l'activer.
+Ensuite, allez dans "Crédentiels" dans le menu de gauche.
+Cliquez sur "Créer des identifiants" et choisissez "Clé API".
+Une fois que la clé est créée, vous verrez une clé d'API générée que vous pouvez utiliser.
+Remplacez 'VOTRE_CLE_API'dans le code HTML :
+
+Dans votre fichier HTML (index.html), dans la balise <script src="https://maps.googleapis.com/maps/api/js?key=VOTRE_CLE_API&callback=initMap" async defer></script>, remplacez 'VOTRE_CLE_API'par la clé d'API Google Maps que vous avez obtenue dans la console Google Cloud. Le code ressemblera à ceci :
+HTML
+
+Copier le code
+<script src="https://maps.googleapis.com/maps/api/js?key=VOTRE_CLE_API&callback=initMap" async defer></script>
+En remplacement 'VOTRE_CLE_API'de votre propre clé d'API, Google identifie votre projet et autorise l'accès à l'API Google Maps JavaScript depuis votre page HTML.
+
+Cela permet d'assurer que la carte Google Maps fonctionne correctement et que l'API soit utilisée en toute sécurité pour votre projet.-->

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion de disponibilité</title>
+  <link rel="stylesheet" href="disp.css">
+  <script src="clamd.js" defer></script>
+</head>
+<body>
+
+<div class="dashboard">
+  <!-- En-tête -->
+  <header class="dashboard-header">
+    <h1>Gestion de disponibilité </h1>
+    <h2>Mises à jour de disponibilité</h2>
+  </header>
+  
+  <!-- Calendrier -->
+  <!-- ... autres éléments du HTML ... -->
+<div class="premier-bloc">
+  <div class="calendar-navigation">
+    <button id="prevMonth">Mois précédent</button>
+    <span id="currentMonth"></span>
+    <button id="nextMonth">Mois suivant</button>
+    <div id="calendar" class="calendar-container">
+      <!-- Le calendrier sera généré par JavaScript -->
+    </div>
+  </div>
+  <section class="section-dispo">
+      <div class="calendar">
+         <h3>Disponibilité</h3>
+        <header class="calendar-header">
+          <!-- Ajoutez ceci sous votre calendrier dans le fichier HTML -->
+          <div id="selectedDateSection" class="selected-date-section">
+            <form action="#">
+              <div id="ens">
+                <div class="fisrt">
+                  <fieldset class="fields1">
+                    <legend>horaires</legend>
+                    <input type="date" id="date1" name="date" required><br/>
+                    <label for="heure">heure de consultation</label><br/>
+                    <input type="time" id="heure" name="heure" required>&nbsp;a&nbsp;<input type="time" id="heure2" name="heure2" required>
+                  </fieldset> 
+                </div>
+              </div>
+              <input type="submit" id="valide" value="valider">
+            </form>
+         </div>
+
+        </header>  
+     </div>  
+    </section>
+  <!-- Historique des rendez-vous -->
+  <section class="historique-section">
+      <header>
+        <h3>Historique des rendez-vous</h3>
+      </header>
+      <div class="history">
+          <!-- Détails de l'historique seront ajoutés ici -->
+      </div>
+   </section>
+</div>
+<div class="deuxieme-bloc">
+  <!-- Liste des prestataires -->
+  <section class="prestatiare-section">
+    <header>
+      <h3>Liste des prestataires de</h3>
+      <button>Voir tout</button>
+    </header>
+    <div class="providers">
+      <!-- Cartes des prestataires seront ajoutées ici -->
+    </div>
+  </section>
+
+  <!-- Rendez-vous à venir -->
+  <section class="rv-section">
+    <header>
+      <h3>Rendez-vous à venir</h3>
+    </header>
+    <div class="rendezvous" data-rdv="Rendez-vous avec Dr. Smith le 12/04">
+      <span>Rendez-vous avec Dr. Smith le 12/04</span>
+      <button class="confirmer">Confirmer</button>
+      <button class="annuler">Annuler</button>
+  </div>
+  
+  </section>
+   </div>
+</div>
+</body>
+</html>

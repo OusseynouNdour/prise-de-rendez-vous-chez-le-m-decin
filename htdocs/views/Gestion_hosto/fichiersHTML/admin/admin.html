@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard admin</title>
+  <link rel="stylesheet" href="admin.css">
+ <!--
+    <script src="clamd.js" defer></script>
+ --> 
+</head>
+<body>
+
+<div class="dashboard">
+  <!-- En-tête -->
+  <header class="dashboard-header">
+    <h1>Tableau de Bord </h1>
+  </header>
+  
+  <!-- Calendrier -->
+  <!-- ... autres éléments du HTML ... -->
+<div class="premier-bloc">
+  <div class="calendar-navigation">
+    <h2>Gestion des utilisateurs</h2>
+    <div id="calendar" class="calendar-container">
+            <img src="compte.png" alt="compteuser" width="30px">
+            <a href="manage-users.php" style="text-decoration: none; font-size: 20px;">Gerer les competes utilisateurs</a>
+            <img src="service.png" alt="service" width="30px">
+            <a href="manage-service-providers.php" style="text-decoration: none; font-size: 20px;">Gerer les prestations des services</a>
+           
+    </div>
+  </div>
+  <section class="section-dispo">
+      <div class="calendar">
+         <h3>Gestion de reservations</h3>
+        <img src="reservation.png" alt="reservation" width="30px">
+        <a href="manage-reservations.html" style="text-decoration: none; font-size: 30px;">Gerer les reservation</a>
+        
+     </div>  
+    </section>
+  <!-- Historique des rendez-vous -->
+  <section class="historique-section">
+      <header>
+        <h3>Gestion du contenu Statistique</h3>
+        <img src="statis.png" alt="" width="20px">
+        <a href="manage-statistics.html" style="text-decoration: none; font-size: 25px;"> Gerer le contenu Statistique</a>
+      </header>
+      <div class="history">
+          <!-- Détails de l'historique seront ajoutés ici -->
+      </div>
+   </section>
+</div>
+<div class="deuxieme-bloc">
+  <!-- Liste des prestataires -->
+  <section class="prestatiare-section">
+    <header>
+      <h3>Gestion des pages d'aide et FAQ</h3>
+      <img src="FAQ.png" alt="FAQ"  width="20px">
+      <a href="manage-help-pages.html" style="text-decoration: none; font-size: 25px;">Gerer la page d'aide et FAQ</a>
+    </header>
+    <div class="providers">
+      <!-- Cartes des prestataires seront ajoutées ici -->
+    </div>
+  </section>
+
+  <!-- Rendez-vous à venir -->
+  <section class="rv-section">
+      <h3>Modération des Avis et Commentaires</h3>
+      <img src="commentaire.png" alt="" width="20px">
+      <a href="moderate-reviews.php" style="text-decoration: none; font-size: 25px;">Moderation les Avis et commen</a>
+  </section>
+   </div>
+</div>
+</body>
+</html>

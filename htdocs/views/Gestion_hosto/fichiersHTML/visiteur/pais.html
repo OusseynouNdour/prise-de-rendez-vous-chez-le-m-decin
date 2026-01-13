@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement en Ligne</title>
+    <link rel="stylesheet" href="stylePai.css">
+</head>
+<body>
+    <div id="pay-form">
+        <div class="payment-form">
+            <h2>Paiement par wave</h2>
+            <form class="form-rew">
+                <img src="wave.jpeg"><br>
+                <label for="card-element">Numero telephone</label><br>
+                <input type="tel" placeholder="mobile"  pattern="(77|78|75|76|33|70)+[0-9]{7}" maxlength="9" required><Br>
+                    <label for="card-element">code secret</label><br>
+                    <input type="password" placeholder="code secret" pattern="[0-9]{4}" maxlength="4" required><Br>
+                    <button type="submit" onclick="valider()" class="pay-form_button">Payer</button>
+            </form>
+            
+        </div>
+
+        
+        <div class="paymen-form">
+            <h2>Paiement par Orange money</h2>
+            <form class="form-row">
+                <img src="om.jpeg"><br>
+                <label for="card-element">Numero telephone</label><br>
+                <input type="tel" placeholder="mobile"  pattern="(77|78|75|76|33|70)+[0-9]{7}" maxlength="9" required><Br>
+                    <label for="card-element">code secret</label><br>
+                    <input type="password" placeholder="code secret" pattern="[0-9]{4}"maxlength="4" required><Br>
+                    <button type="submit" onclick="valider()" class="pay-form_button">Payer</button>
+                </form>
+        </div>
+    </div>
+    <script src="index.js" defer></script>
+</body>
+</html>

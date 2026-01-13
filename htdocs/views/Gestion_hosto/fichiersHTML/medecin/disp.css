@@ -1,0 +1,141 @@
+/* Styles généraux */
+/*body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d2cfcf;
+  }*/
+  body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d2cfcf;
+  }
+  
+ /* .dashboard {
+    max-width: 1800px;
+    margin: auto;
+    background-color: #9d9b9b;
+    padding: 20px;
+  }*/
+  .dashboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .premier-bloc, .deuxieme-bloc {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+  .calendar-navigation, .section-dispo, .historique-section {
+    flex: 1;
+    padding: 20px;
+    margin: 10px;
+    overflow-y: auto; 
+    box-sizing: border-box;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    background-color:white;
+  }
+  
+  .calendar-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* Afficher les jours de la semaine côte à côte */
+    gap: 10px;
+  }
+  
+  .calendar-navigation button {
+    margin: 0 10px;
+  }
+
+  /* Ajoutez ceci à la fin de votre fichier CSS */
+.selected-date-section {
+    margin-top: 20px;
+  }
+  
+  .selected-date-section h2 {
+    margin-bottom: 10px;
+  }
+  
+  .selected-date-section div {
+    margin-bottom: 5px;
+  }
+  
+  .selected-date-section label {
+    margin-right: 5px;
+  }
+  
+ .prestatiare-section{
+    background-color: #fff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  .calendar-container > div {
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+  }
+
+  .header {
+    font-weight: bold;
+  }
+  
+  .day {
+    border-radius: 50%; /* Rendre les jours circulaires */
+  }
+  #prevMonth,#nextMonth{
+    margin-bottom: 15px;
+  }
+  .prev-month,.next-month {
+    color: #cccccc; /* Griser les jours qui ne sont pas dans le mois actuel */
+  }
+  
+  .today {
+    background-color: #e0e0e0; /* Marquer le jour actuel */
+  }
+  #validerDate{
+    background-color: rgb(97, 25, 240);
+    font-weight: bold;
+    border: none;
+    color: white;
+    font-size: 1.8em;
+    margin-top: 30px;
+    cursor: pointer;
+  }
+  .rv-section{
+    background-color: #fff;
+    margin: 50px;
+    margin-left: auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .calendar-controls button {
+    background-color: transparent;
+    border: none;
+    font-size: 1.5em;
+  }
+  
+  #calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  #calendar-table th, #calendar-table td {
+    text-align: center;
+    padding: 5px;
+  }
+  
+  /* ... autres styles CSS ... */

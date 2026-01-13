@@ -1,0 +1,113 @@
+h1{text-align: center;}
+table{border-collapse: collapse;}tr, td{padding: 25px;}/*.entree{padding-right: 5px;}*/img{width: 350px;}
+.intro {
+    width: 70%;
+    height: auto; /* pour que la hauteur s'ajuste automatiquement */
+    border-radius: 5%;
+    border: double 15px white; /* J'ai combiné les quatre lignes de bordure en une seule */
+    padding: 5px;
+    margin-left: 80px;
+    font-size: 20px;
+    box-sizing: border-box; /*inclure la bordure dans la largeur et hauteur totales */
+}
+
+.connection{
+    width: 300px;height: 500px;border-radius: 5%;border-top: double 15px white; border-right: double 15px white;border-bottom: double 15px white; border-left: double 15px white; padding-bottom: 5px;margin-right: 100px;font-size: 20px;display: inline-block;}
+.connection a{display: block; border: solid; border-radius: 30px;border-color: aliceblue;text-align: center;margin-bottom: 30px;background-color: #8aa4ca;text-decoration: solid;height: 50px;width: 250px;margin-right: 5px;margin-left: 15px;font-size: xx-large; color: #ffffff;}
+body{background-color: #f4f4f4;}
+footer {
+    background-color: #5e5050;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+footer div {
+    color: aliceblue;
+}
+
+.staff {
+    margin: 0;
+}
+
+.help {
+    margin: 0;
+}
+
+.social_media {
+    margin: 0;
+}
+
+strong {
+    margin-left: 10px;
+}
+
+footer div a{color: #ffffff;}
+body {
+    /*font-family: Arial, sans-serif;*/
+    background-color: #e6e6e6;
+    color: #333;
+    margin: 0;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #4a6fa4;
+    width: 60px;
+    text-align: center;
+}
+
+.icon {
+    display: inline;
+    padding: 10px;
+    transition: background 0.3s;
+}
+
+.icon img {
+    width: 30px;
+    height: 30px;
+}
+
+.icon:hover {
+    background: #555;
+}
+
+@media only screen and (max-width: 600px) {
+    h1, h2, p, .intro, .connection {
+        width: 100%; /* Ajuste la largeur des éléments */
+        margin: 0;
+        padding: 10px;
+    }
+
+    /* img { */
+        /* width: 100%; Ajuste la taille de l'image */
+        /* height: auto; */
+    /* } */
+    .help, .social_media {
+        margin: 0; /* Ajuste la marge */
+    }
+
+    .staff {
+        margin-left: 0; /* Ajuste la marge */
+    }
+}
+/* .img-container { */
+    /* max-width: 100%; */
+    /* height: auto;  */
+/* } */
+@media screen and (max-width: 600px) {
+    .intro {
+        display: none;
+    }
+    .connection {
+        width: 100%;
+        margin-left: 0%; /* Cela centre la section */
+        text-align: center; /* Cela centre le texte à l'intérieur de la section */
+    }  
+    footer{margin: 0;}    
+    .intro{margin-left: 0;}  
+}

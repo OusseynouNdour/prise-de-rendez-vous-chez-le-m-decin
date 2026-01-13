@@ -1,0 +1,21 @@
+body{background-color: #e6e6e6; }
+.container {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.8s ease; /* Animation de transition */
+}
+
+.centered {
+    transform: translate(150%, -150%);
+}
+#pass{margin-bottom: 5px;}
+.other_container {
+    position: absolute;
+    left: 30%;
+    width: 300px;
+    top: 20%;
+    transform: translateY(-50%);
+    transition: transform 0.8s ease; /* Animation de transition */
+}

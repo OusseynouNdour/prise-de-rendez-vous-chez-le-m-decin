@@ -1,0 +1,70 @@
+/* Style de base pour le conteneur .pay-form */
+#pay-form {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Espacement de 20px entre les formulaires */
+}
+
+.payment-form, .paymen-form {
+    border: 2px solid #007BFF; /* Couleur bleue médicale */
+    width: 400px;
+    height: auto;
+    text-align: center;
+    padding: 20px; /* Ajustement du padding */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Légère ombre pour la profondeur */
+}
+
+/* Titre principal */
+p {
+    text-align: center;
+    font-size: 2.9em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+a {
+    display: flex;
+    justify-content: center;
+}
+/* Style des formulaires */
+.payment-form, .paymen-form {
+    background-color: #f9f9f9; /* Couleur de fond légère */
+    border-radius: 8px; /* Coins arrondis */
+}
+
+/* Style spécifique au formulaire "Paiement par wave" */
+.payment-form h2, .paymen-form h2 {
+    font-size: 20px;
+    color: #007BFF; /* Couleur bleue médicale pour le titre */
+    margin-bottom: 15px;
+}
+
+.payment-form img, .paymen-form img {
+    max-width: 80px; /* Ajustement de la taille de l'image */
+    margin-bottom: 15px;
+}
+
+/* Style des champs de formulaire */
+.pay-form input {
+    width: calc(100% - 20px); /* Ajustement pour le padding */
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style du bouton de paiement */
+.pay-form_button {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Style des étiquettes de champ de formulaire */
+.pay-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}

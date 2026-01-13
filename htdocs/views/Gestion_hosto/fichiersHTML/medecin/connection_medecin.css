@@ -1,0 +1,105 @@
+/*.principal{
+    margin-left: 500px;
+    margin-right: 450px;
+    padding-left: 50px;
+    padding-bottom: 100px;
+    /*border: 5px  solid;*/
+    /*border-radius: 9px 9px 9px 9px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+.connecter{
+    margin-left: 70px;
+    font-weight: bold;
+}
+div input{
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#case{
+    color: blue;
+    font-size: 2em;
+    text-decoration-line: none;
+    display: inline-block;
+    margin-top: 50px;
+    border: 5px white solid;
+    background-color:  rgb(241, 233, 233);
+}
+a{
+    display: block;
+}
+
+body{
+    background-image: url("connect.png");
+}
+#case:hover{
+    background-color: white;
+}*/
+
+
+
+
+
+
+
+/* Styles de base */
+.principal {
+    margin-left: 10%; 
+    margin-right: 50%; 
+    padding-left: 2%; 
+    padding-bottom: 5%; /* Utilisation de pourcentage */
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+.connecter {
+    margin-left: 5%; /* Utilisation de pourcentage */
+    font-weight: bold;
+}
+
+div input {
+    margin-bottom: 2%; /* Utilisation de pourcentage */
+    /*padding: 1em; /* Utilisation d'unités relatives (em) */
+    border-radius: 5px;
+    height: 25px;
+    width: 300px;
+}
+
+#case {
+    color: blue;
+    font-size: 2em;
+    text-decoration-line: none;
+    display: inline-block;
+    margin-top: 2%; /* Utilisation de pourcentage */
+    border: 5px white solid;
+    background-color: rgb(241, 233, 233);
+}
+
+a {
+    display: block;
+}
+
+body {
+    background-image: url("connect.png");
+}
+
+/* Media queries pour l'adaptation aux écrans */
+@media screen and (max-width: 768px) {
+    /* Ajustez les styles pour les écrans de 768px de large ou moins */
+    .principal {
+        margin: 5%;
+        padding: 1%;
+    }
+
+    .connecter {
+        margin: 2%;
+    }
+
+    div input {
+        margin-bottom: 1%;
+        padding: 0.5em;
+    }
+
+    #case {
+        font-size: 1.5em;
+        margin-top: 1%;
+    }
+}
